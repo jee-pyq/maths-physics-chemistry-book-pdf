@@ -1,7 +1,3 @@
-Here is an expanded, detailed, and emoji-rich version of your description, ready to be copied straight onto your website, app, product page, or promotional materials.
-
----
-
 ### **🚀 Complete JEE Main & Advanced PYQ Question Bank + Concept Builder (3-in-1 Study System)**
 
 **🛑 Stop buying multiple books, thick guides, and extra DPPs!** Everything you need to master **JEE Main** and **JEE Advanced** is now organized into one complete, teacher-guided study system—available in crisp, ready-to-print PDF formats.
@@ -50,5 +46,14 @@ To make learning, daily practice, and last-minute revision completely stress-fre
 * **🏠 Self-Study Students** who need clear, teacher-style explanations instead of cryptic, skipped-step book solutions.
 * **⏱️ Repeaters & Droppers** who want maximum practice and quick revision without wasting time hunting across multiple books.
 * **💰 Smart Learners & Parents** who want to learn, practice, and revise from one reliable source—saving thousands of rupees on extra books and coaching sheets.
+
+---
+
+### **🔗 Connect & Access Our Resources**
+
+* **🌐 Websites:** **www.cbse.page** | **www.cuet.pw**
+* **🚀 JEE Portal:** **jee.cbse.page** | **jee.cuet.pw**
+* **📱 App Link:** **app.cbse.page** | **app.cuet.pw**
+* **📢 Telegram Channels:** **@jee_cbse** | **@class_12th_pyq**
 
 ---
