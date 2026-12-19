@@ -49,11 +49,12 @@ To make learning, daily practice, and last-minute revision completely stress-fre
 
 ---
 
+
 ### **🔗 Connect & Access Our Resources**
 
-* **🌐 Websites:** **www.cbse.page** | **www.cuet.pw**
-* **🚀 JEE Portal:** **jee.cbse.page** | **jee.cuet.pw**
-* **📱 App Link:** **app.cbse.page** | **app.cuet.pw**
-* **📢 Telegram Channels:** **t.me/jee_cbse** | **t.me/class_12th_pyq**
+* **🌐 Websites:** [www.cbse.page](https://www.cbse.page) | [www.cuet.pw](https://www.cuet.pw)
+* **🚀 JEE Portal:** [jee.cbse.page](https://jee.cbse.page) | [jee.cuet.pw](https://jee.cuet.pw) 
+* **📱 App Link:** [app.cbse.page](https://app.cbse.page) | [app.cuet.pw](https://app.cuet.pw) 
+* **📢 Telegram Channels:** [@jee_cbse](https://t.me/jee_cbse) | [@class_12th_pyq](https://t.me/class_12th_pyq)
 
 ---
