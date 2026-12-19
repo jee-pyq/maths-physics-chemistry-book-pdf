@@ -54,6 +54,6 @@ To make learning, daily practice, and last-minute revision completely stress-fre
 * **🌐 Websites:** **www.cbse.page** | **www.cuet.pw**
 * **🚀 JEE Portal:** **jee.cbse.page** | **jee.cuet.pw**
 * **📱 App Link:** **app.cbse.page** | **app.cuet.pw**
-* **📢 Telegram Channels:** **@jee_cbse** | **@class_12th_pyq**
+* **📢 Telegram Channels:** **t.me/jee_cbse** | **t.me/class_12th_pyq**
 
 ---
