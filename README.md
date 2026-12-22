@@ -24,6 +24,7 @@ To make learning, daily practice, and last-minute revision completely stress-fre
 * Contains every chapter and topic arranged neatly in a logical, year-wise order.
 * Every single question comes with a **full, line-by-line solution** that combines theory and problem-solving simultaneously.
 * **Best for:** Learning concepts from scratch, clearing doubts without a tutor, and understanding the exact logic behind JEE questions.
+* ***Note:*** All JEE Main Previous Year Questions (PYQs) in this pyq question bank are arranged strictly in reverse chronological order—starting from 2026 (April session, followed by January session), then 2025 (April, then January), and so on. If a topic does not contain questions from the latest year, it simply means no question was asked from that topic in that year. For example, if Topic 1 begins directly with 2025 questions, it indicates that no questions were asked from that topic in 2026.
 
 
 2. **📄 Module 2: Compact PYQ-Only Printout PDF**
